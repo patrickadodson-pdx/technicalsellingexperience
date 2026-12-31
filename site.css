@@ -84,17 +84,18 @@ blockquote footer{font-size:15px;color:var(--gray)}
 .wwh{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:32px 0}
 .wwh div{padding:22px 24px;background:var(--green-wash)}
 .wwh div+div{border-left:4px solid #fff}
-.wwh .eng{background:var(--umber-wash)}
+.wwh .eng{background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
 .wwh b{display:block;font:700 48px/1 var(--disp);color:var(--green)}
-.wwh .eng b,.eng-t{color:var(--umber)}
+.wwh .eng b{color:var(--ink)}
 .wwh i{display:block;font-style:normal;font-weight:600;font-size:15px;margin:6px 0 10px}
 .wwh p{margin:0;font-size:16px}
 table{width:100%;border-collapse:collapse;margin:22px 0 28px;font-size:16px;line-height:1.45}
 th,td{text-align:left;vertical-align:top;padding:13px 16px 13px 0;border-bottom:1px solid var(--line)}
 thead th{font-size:15px;color:var(--green);border-bottom:2px solid var(--green)}
 tbody th{font:600 21px/1.2 var(--disp);color:var(--green);white-space:nowrap;padding-right:24px}
-td.eng,th.eng{background:var(--umber-wash);padding-left:16px}
-thead th.eng{color:var(--umber);border-bottom-color:var(--umber)}
+td.me,th.me{background:var(--green-wash);padding-left:16px}
+td.me+td,th.me+th{padding-left:16px}
+
 tr.mine>*{background:var(--green-wash)}tr.mine th{padding-left:14px;white-space:normal}
 .cycle{margin:22px 0}
 .cycle p{background:var(--green);color:#fff;padding:12px 18px;margin:0 0 6px;max-width:none;font-size:16px}
@@ -157,10 +158,11 @@ tr{border-bottom:2px solid var(--green);padding:14px 0}
 tbody th,td,tr.mine th,tr.mine td{border:0;padding:5px 12px}
 tbody th{font-size:24px}
 td::before{content:attr(data-l);display:block;font-size:14px;font-weight:600;color:var(--green)}
-td.eng::before{color:var(--umber)}
+
 figure img{height:auto;max-height:none}.big img{max-height:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 @media(max-width:1200px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:640px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{min-height:112px}.tpanel{padding:16px 16px 8px;scroll-margin-top:80px}.tpanel li a{grid-template-columns:26px minmax(0,1fr)}.tpanel li em{grid-column:2}}
+.stats+.points{margin-top:40px}
